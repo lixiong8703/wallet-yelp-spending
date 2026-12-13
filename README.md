@@ -7,9 +7,9 @@
 One line, at most 199 characters: a worn-out wallet leaves a Yelp-style
 review of the person who keeps emptying it.
 
-## The entry (196 characters)
+## The entry (179 characters / 189 UTF-8 bytes)
 
-> ★★☆☆☆ I've been through his 2:47 a.m. $189 air fryer, the $64 plant he named Kevin, and Duolingo Plus, last opened for one Spanish lesson. Kevin died. The subscription lives. I keep both receipts.
+> ★★☆☆☆ I've survived a 2:47 a.m. $189 air fryer, the $64 plant he named Kevin, and Duolingo Plus after one Spanish lesson. Kevin died. The subscription lives. I keep both receipts.
 
 ## Why this line
 
@@ -28,7 +28,9 @@ review of the person who keeps emptying it.
 
 The line was picked from a 19-candidate pool through an elimination
 tournament scored against the published judge criteria (Yelp framing,
-joke landing, tired-but-fond wallet voice, specificity, fresh angle).
+joke landing, tired-but-fond wallet voice, specificity, fresh angle),
+then tightened in rework to 179 characters / 189 UTF-8 bytes so it sits
+safely under the 199 limit under both a character and a byte reading.
 
 ## Run it
 
@@ -40,7 +42,8 @@ bun run main.ts
 
 This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`), UTF-8 with no trailing newline, after a
-gate check that rejects anything blank, multi-line, or over 199 characters.
+gate check that rejects anything blank, multi-line, over 199 characters,
+or over 199 UTF-8 bytes.
 
 ## License
 
